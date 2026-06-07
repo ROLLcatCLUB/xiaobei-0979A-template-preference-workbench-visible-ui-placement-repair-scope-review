@@ -1,0 +1,20 @@
+# 0979A_TEMPLATE_PREFERENCE_WORKBENCH_VISIBLE_UI_PLACEMENT_REPAIR_SCOPE_CONTRACT Report
+
+Status: `CONTRACT_PASS`.
+
+0979A opens only a placement repair scope. It does not perform placement repair.
+
+```text
+source_0978F=SEALED_WITH_PRODUCT_CAVEAT
+source_first_viewport_visible=False
+current_template_preference_dom_present=True
+placement_patch_candidate_allowed_next=true
+placement_real_apply_allowed_next=false
+interaction_enablement_allowed_next=false
+new_frontend_modified=false
+provider_called=false
+memory_read=false
+memory_write=false
+database_connected=false
+next_stage=0979B_TEMPLATE_PREFERENCE_WORKBENCH_VISIBLE_UI_PLACEMENT_REPAIR_PATCH_CANDIDATE_CONTRACT
+```
